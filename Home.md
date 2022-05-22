@@ -2,6 +2,6 @@
 ### Learn how to use the App
 On the following Pages you're going to learn how this App works and what Advantages it provides you.
 
-Contents: \
+Content: \
 [Installation](https://github.com/Jules-sh/2Do/wiki/Installation) \
 [Add a Todo](https://github.com/Jules-sh/2Do/wiki/Add-a-new-Todo)
