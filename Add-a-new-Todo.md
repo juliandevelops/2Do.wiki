@@ -1,4 +1,4 @@
-How to add a new Todo
+# How to add a new Todo
 
 When you open the App, you find a round Button with a + Sign on it \
 in the bottom right corner of your Screen. \
