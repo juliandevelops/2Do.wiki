@@ -5,4 +5,4 @@ On the following Pages you're going to learn how this App works and what Advanta
 Content: \
 [Installation](https://github.com/Jules-sh/2Do/wiki/Installation) \
 [Add a Todo](https://github.com/Jules-sh/2Do/wiki/Add-a-new-Todo) \
-[Add a Brainstorm Note] (https://github.com/Jules-sh/2Do/wiki/Add-a-new-Brainstorm-Note)
+[Add a Brainstorm Note](https://github.com/Jules-sh/2Do/wiki/Add-a-new-Brainstorm-Note)
